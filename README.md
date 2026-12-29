@@ -1,5 +1,7 @@
 # 课栈 · Kezhan
 
+## 垃圾项目，明年重构
+
 <!-- upstream-attribution -->
 ## 开源协议与上游项目
 
